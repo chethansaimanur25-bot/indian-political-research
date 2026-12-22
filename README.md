@@ -27,9 +27,9 @@ Indian politics at national and state level. The first detailed study is Andhra 
 | Published reports | None yet |
 
 ## Structure
+Current folders:
 - `docs/` research standards, source register, data dictionary, naming rules, verification checklist
 - `templates/` template for each research project
 - `states/` state-wise studies (Andhra Pradesh first)
-- `elections/` Lok Sabha and State Assembly elections
-- `national-politics/`, `parties-and-campaigns/`, `governance-and-policy/`, `political-developments/`
-- `publications/` finished reports and articles
+
+Planned folders, added only when there is real work to put in them: `elections/`, `national-politics/`, `parties-and-campaigns/`, `governance-and-policy/`, `political-developments/` and `publications/`.
